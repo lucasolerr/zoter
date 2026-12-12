@@ -92,8 +92,6 @@ limit of open FDs, or fork children that don't exec, run in a process of their o
 ## Development Guidelines
 
 - **MSRV**: 1.88.0, which zlink has.
-- **Commit style**: Emoji prefix only, no package prefix — this is a single crate (e.g.,
-  "🐛 Fix the count of the stored file descriptors").
 - **Commit emoji**: copy the emoji that starts a commit message byte for byte from gimoji's
   [`emojis.json`](https://raw.githubusercontent.com/zeenix/gimoji/refs/heads/main/emojis.json)
   rather than typing it: some end with an invisible variation selector (U+FE0F), and commitlint
